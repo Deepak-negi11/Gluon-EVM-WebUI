@@ -45,8 +45,13 @@ if (audit) {
     ws: "high",
     // Unresolved. Not bundled: the wagmi config has no WalletConnect connector.
     // Remove before adding a WalletConnect connector, or once npm audit clears them.
+    "@wagmi/connectors": "high",
+    "@walletconnect/core": "high",
+    "@walletconnect/sign-client": "high",
+    "@walletconnect/universal-provider": "high",
     "@walletconnect/utils": "high",
     "decode-uri-component": "high",
+    "es-toolkit": "high",
     "query-string": "high",
     // Newly reported by the October 24, 2026 npm advisory database:
     "@reown/appkit": "high",
@@ -105,7 +110,8 @@ if (audit) {
     "\nUnresolved exceptions: next (critical), postcss (high), ws (high), " +
       "@reown/appkit family (high), @walletconnect/ethereum-provider (high), " +
       "abitype (high), viem (high), zod (high), " +
-      "@walletconnect/utils (high), decode-uri-component (high), " +
+      "@wagmi/connectors (high), @walletconnect core, sign-client, " +
+      "universal-provider and utils (high), decode-uri-component (high), es-toolkit (high), " +
       "query-string (high). Tracking: GitHub issue #75.",
   )
 }
